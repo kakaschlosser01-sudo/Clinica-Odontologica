@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clínica Alvorada Odontologia | Dentista com atendimento no horário marcado</title>
+<meta name="description" content="Clínica odontológica com avaliação detalhada, orçamento por escrito e atendimento no horário. Limpeza, clareamento, canal, implantes e aparelhos.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --azul-950:#071d36;
+  --azul-900:#0b2a4a;
+  --azul-700:#14529f;
+  --azul-600:#1b6bd1;
+  --azul-300:#9cc3f2;
+  --azul-100:#e3eefc;
+  --azul-50:#f3f8fe;
+  --texto:#1c2b3d;
+  --texto-suave:#52627a;
+  --linha:#d9e5f4;
+  --branco:#ffffff;
+  --raio:18px;
+  --fonte:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;font-family:var(--fonte);font-size:17px;line-height:1.65;color:var(--texto);background:var(--branco);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:100%;width:100%;object-fit:cover}
+h1,h2,h3,p,ul,figure{margin:0}
+ul{padding:0;list-style:none}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--azul-600);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+section{padding:96px 0}
+h1{font-size:clamp(2.3rem,5vw,3.6rem);line-height:1.08;letter-spacing:-.025em;font-weight:800;color:var(--azul-900)}
+h2{font-size:clamp(1.8rem,3.4vw,2.5rem);line-height:1.15;letter-spacing:-.02em;font-weight:800;color:var(--azul-900)}
+h3{font-size:1.15rem;line-height:1.3;font-weight:700;color:var(--azul-900)}
+.lead{font-size:1.15rem;color:var(--texto-suave);max-width:54ch}
+.cabecalho-secao{max-width:640px;margin-bottom:48px}
+.cabecalho-secao p{margin-top:14px;color:var(--texto-suave)}
+
+/* Botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 26px;border-radius:999px;font-weight:700;font-size:1rem;text-decoration:none;border:2px solid transparent;transition:background .2s,color .2s,border-color .2s}
+.btn-primario{background:var(--azul-600);color:#fff}
+.btn-primario:hover{background:var(--azul-700)}
+.btn-contorno{border-color:var(--azul-300);color:var(--azul-700);background:transparent}
+.btn-contorno:hover{background:var(--azul-100)}
+.btn-claro{background:#fff;color:var(--azul-900)}
+.btn-claro:hover{background:var(--azul-100)}
+
+/* Topo */
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--linha)}
+.topo{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:72px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;color:var(--azul-900);font-size:1.1rem;line-height:1.1}
+.logo-marca{width:36px;height:36px;border-radius:11px;background:var(--azul-600);display:grid;place-items:center}
+.logo-marca svg{width:20px;height:20px}
+.logo small{display:block;font-weight:500;font-size:.72rem;color:var(--texto-suave);letter-spacing:.01em}
+nav ul{display:flex;gap:28px}
+nav a{text-decoration:none;font-weight:600;font-size:.95rem;color:var(--texto-suave);padding:6px 0;border-bottom:2px solid transparent;transition:color .2s,border-color .2s}
+nav a:hover{color:var(--azul-700);border-color:var(--azul-600)}
+.topo .btn{padding:10px 20px;font-size:.92rem}
+
+/* Hero */
+.hero{position:relative;display:flex;align-items:center;min-height:660px;background:var(--azul-100);overflow:hidden}
+.hero-fundo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:72% 22%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(255,255,255,.97) 0%,rgba(255,255,255,.92) 36%,rgba(255,255,255,.4) 66%,rgba(255,255,255,0) 100%)}
+.hero-conteudo{position:relative;z-index:1;padding:96px 0;display:flex;align-items:flex-end;justify-content:space-between;gap:32px}
+.hero-texto{max-width:580px}
+.hero .lead{margin:22px 0 32px}
+.acoes{display:flex;flex-wrap:wrap;gap:12px}
+.hero-nota{margin-top:26px;font-size:.92rem;color:var(--texto-suave)}
+.selo{background:#fff;border:1px solid var(--linha);border-radius:var(--raio);padding:16px 20px;box-shadow:0 18px 40px rgba(11,42,74,.14);max-width:260px;flex-shrink:0}
+.selo strong{display:block;color:var(--azul-900);font-size:1rem;line-height:1.3}
+.selo span{font-size:.88rem;color:var(--texto-suave);line-height:1.4;display:block;margin-top:4px}
+
+/* Faixa de garantias */
+.faixa{padding:0;background:var(--azul-900);color:#fff}
+.faixa ul{display:grid;grid-template-columns:repeat(4,1fr)}
+.faixa li{padding:28px 24px;border-left:1px solid rgba(255,255,255,.14);font-size:.95rem;line-height:1.45;color:#d4e4f8}
+.faixa li:first-child{border-left:0;padding-left:0}
+.faixa strong{display:block;color:#fff;font-size:1.02rem;margin-bottom:2px}
+
+/* Tratamentos */
+.trat-lista{display:grid;grid-template-columns:repeat(2,1fr);column-gap:64px}
+.trat{display:grid;grid-template-columns:56px 1fr;gap:20px;padding:30px 0;border-top:1px solid var(--linha)}
+.trat-icone{width:56px;height:56px;border-radius:16px;background:var(--azul-100);display:grid;place-items:center}
+.trat-icone svg{width:26px;height:26px;stroke:var(--azul-700);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.trat p{margin-top:6px;color:var(--texto-suave);font-size:.98rem}
+
+/* Sobre */
+.sobre{background:var(--azul-50)}
+.sobre-grade{display:grid;grid-template-columns:.9fr 1.1fr;gap:72px;align-items:center}
+.sobre figure{height:520px;border-radius:var(--raio);overflow:hidden;background:var(--azul-100)}
+.sobre h2{margin-bottom:18px}
+.sobre p{color:var(--texto-suave)}
+.sobre p+p{margin-top:14px}
+.pontos{margin-top:28px;display:grid;gap:14px}
+.pontos li{display:grid;grid-template-columns:26px 1fr;gap:12px;align-items:start}
+.pontos li::before{content:"";width:26px;height:26px;border-radius:50%;background:var(--azul-600) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center/14px no-repeat;margin-top:2px}
+
+/* Passos */
+.passos{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;counter-reset:passo}
+.passo{counter-increment:passo;background:#fff;border:1px solid var(--linha);border-radius:var(--raio);padding:32px}
+.passo::before{content:counter(passo);display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--azul-900);color:#fff;font-weight:700;margin-bottom:20px}
+.passo p{margin-top:8px;color:var(--texto-suave);font-size:.98rem}
+
+/* Galeria */
+.galeria{background:var(--azul-900)}
+.galeria h2{color:#fff}
+.galeria .cabecalho-secao p{color:#b9d0ee}
+.grade-fotos{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:210px;gap:14px}
+.grade-fotos figure{border-radius:14px;overflow:hidden;background:#143a66}
+.grade-fotos .g1{grid-column:span 2;grid-row:span 2}
+.grade-fotos .g4{grid-column:span 2}
+
+/* FAQ */
+.faq-grade{display:grid;grid-template-columns:.8fr 1.2fr;gap:72px;align-items:start}
+details{border-top:1px solid var(--linha);padding:22px 0}
+details:last-child{border-bottom:1px solid var(--linha)}
+summary{cursor:pointer;font-weight:700;color:var(--azul-900);font-size:1.05rem;list-style:none;display:flex;justify-content:space-between;gap:20px;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.5rem;line-height:1;color:var(--azul-600);font-weight:500;transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{margin-top:12px;color:var(--texto-suave);max-width:60ch}
+
+/* Localização */
+.local{background:var(--azul-50)}
+.local-grade{display:grid;grid-template-columns:1.2fr .8fr;gap:28px;align-items:stretch}
+.mapa{border-radius:var(--raio);overflow:hidden;min-height:480px;background:var(--azul-100);border:1px solid var(--linha)}
+.mapa iframe{width:100%;height:100%;min-height:480px;border:0;display:block}
+.info{background:#fff;border:1px solid var(--linha);border-radius:var(--raio);padding:34px}
+.info h3{margin-bottom:22px;font-size:1.3rem}
+.info dl{margin:0;display:grid;gap:20px}
+.info dt{font-weight:700;color:var(--azul-900);font-size:.95rem}
+.info dd{margin:2px 0 0;color:var(--texto-suave);font-size:.98rem}
+.info .btn{margin-top:28px;width:100%}
+
+/* Chamada final */
+.final{background:var(--azul-700);color:#fff;padding:80px 0}
+.final-grade{display:flex;align-items:center;justify-content:space-between;gap:32px;flex-wrap:wrap}
+.final h2{color:#fff;max-width:20ch}
+.final p{margin-top:12px;color:#d4e4f8;max-width:46ch}
+
+/* Rodapé */
+footer{background:var(--azul-950);color:#9fb6d3;padding:40px 0;font-size:.9rem}
+.rodape{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+footer strong{color:#fff}
+
+/* Responsivo */
+@media (max-width:980px){
+  section{padding:72px 0}
+  .sobre-grade,.faq-grade,.local-grade{grid-template-columns:1fr;gap:40px}
+  .hero{min-height:0}
+  .hero::after{background:linear-gradient(180deg,rgba(255,255,255,.95) 0%,rgba(255,255,255,.88) 60%,rgba(255,255,255,.7) 100%)}
+  .hero-conteudo{flex-direction:column;align-items:flex-start;padding:64px 0}
+  .hero-fundo{object-position:70% 10%}
+  .faixa ul{grid-template-columns:repeat(2,1fr)}
+  .faixa li:nth-child(3){border-left:0;padding-left:0}
+  .faixa li{border-top:1px solid rgba(255,255,255,.14)}
+  .faixa li:nth-child(-n+2){border-top:0}
+  .trat-lista{grid-template-columns:1fr}
+  .passos{grid-template-columns:1fr}
+  .grade-fotos{grid-template-columns:repeat(2,1fr);grid-auto-rows:180px}
+  .sobre figure{height:380px}
+}
+@media (max-width:760px){
+  .topo{flex-wrap:wrap;padding:10px 0 0;gap:8px 16px}
+  nav{order:3;width:100%;overflow-x:auto;margin:0 -20px;padding:0 20px;scrollbar-width:none}
+  nav::-webkit-scrollbar{display:none}
+  nav ul{gap:22px;white-space:nowrap;padding-bottom:8px}
+  html{scroll-padding-top:120px}
+}
+@media (max-width:520px){
+  .faixa ul{grid-template-columns:1fr}
+  .faixa li{border-left:0;padding-left:0;border-top:1px solid rgba(255,255,255,.14)}
+  .faixa li:first-child{border-top:0}
+  .grade-fotos .g1,.grade-fotos .g4{grid-column:span 2}
+  .btn{width:100%}
+  .topo .btn{width:auto}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap topo">
+    <a class="logo" href="#inicio" aria-label="Clínica Alvorada Odontologia, ir ao início">
+      <span class="logo-marca" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 3.5C5.3 3.5 3.5 5.200 3.500 7.500c0 2 .8 3.400 1.500 5 .8 1.800.9 4.800 1.700 7 .4 1 1.500 1 1.900 0 .6-1.600.8-3.500 2-3.500h0c1.200 0 1.400 1.900 2 3.500.4 1 1.500 1 1.900 0 .8-2.200.9-5.200 1.700-7 .7-1.600 1.500-3 1.500-5 0-2.300-1.800-4-4-4-1.500 0-2.200.7-3 .7s-1.500-.7-3-.7z"/></svg>
+      </span>
+      <span>Alvorada<small>Clínica Odontológica</small></span>
+    </a>
+    <nav aria-label="Principal">
+      <ul>
+        <li><a href="#tratamentos">Tratamentos</a></li>
+        <li><a href="#clinica">A clínica</a></li>
+        <li><a href="#atendimento">Como funciona</a></li>
+        <li><a href="#galeria">Galeria</a></li>
+        <li><a href="#duvidas">Dúvidas</a></li>
+        <li><a href="#localizacao">Localização</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-primario" href="https://wa.me/5541999990000?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener">Agendar</a>
+  </div>
+</header>
+
+<main>
+<!-- INÍCIO -->
+<section class="hero" id="inicio">
+  <img class="hero-fundo" src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=1800&q=75" alt="Cirurgiã-dentista sorrindo, de jaleco branco">
+  <div class="wrap hero-conteudo">
+    <div class="hero-texto">
+      <h1>Conquiste o sorriso que sempre sonhou.</h1>
+      <p class="lead">Avaliação completa, plano de tratamento por escrito e atendimento no horário combinado. Você sabe o que será feito, quanto custa e quanto tempo leva antes da primeira intervenção.</p>
+      <div class="acoes">
+        <a class="btn btn-primario" href="https://wa.me/5541999990000?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener">Agendar avaliação</a>
+        <a class="btn btn-contorno" href="#tratamentos">Ver tratamentos</a>
+      </div>
+      <p class="hero-nota">Resposta pelo WhatsApp em até 1 hora útil, de segunda a sábado.</p>
+    </div>
+    <div class="selo">
+      <strong>Dor ou urgência?</strong>
+      <span>Reservamos horários no mesmo dia para casos de dor aguda, dente quebrado ou inchaço.</span>
+    </div>
+  </div>
+</section>
+
+<!-- GARANTIAS -->
+<section class="faixa" aria-label="Diferenciais de atendimento">
+  <div class="wrap">
+    <ul>
+      <li><strong>Hora marcada</strong>Tolerância de espera de até 15 minutos.</li>
+      <li><strong>Orçamento por escrito</strong>Valores e etapas definidos antes de iniciar.</li>
+      <li><strong>Material esterilizado</strong>Autoclave e instrumentos lacrados em cada consulta.</li>
+      <li><strong>Pagamento facilitado</strong>Parcelamento no cartão e convênios selecionados.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- TRATAMENTOS -->
+<section id="tratamentos">
+  <div class="wrap">
+    <div class="cabecalho-secao">
+      <h2>Tratamentos para cada fase do cuidado</h2>
+      <p>Da limpeza de rotina à reabilitação completa, tudo é feito na própria clínica, pela mesma equipe que acompanha o seu caso.</p>
+    </div>
+    <div class="trat-lista">
+      <article class="trat">
+        <div class="trat-icone"><svg viewBox="0 0 24 24"><path d="M12 3l1.8 4.6L18.500 9l-4.700 1.400L12 15l-1.800-4.600L5.500 9l4.700-1.400z"/><path d="M19 15l.8 2 2 .8-2 .8L19 21l-.8-2.400-2-.8 2-.8z"/></svg></div>
+        <div><h3>Limpeza e prevenção</h3><p>Remoção de tártaro e placa, aplicação de flúor e orientação de higiene para o seu caso. Indicada a cada seis meses, ou antes, se houver gengiva sangrando.</p></div>
+      </article>
+      <article class="trat">
+        <div class="trat-icone"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.600 5.600L7 7M17 17l1.400 1.400M5.600 18.400L7 17M17 7l1.400-1.400"/></svg></div>
+        <div><h3>Clareamento dental</h3><p>Em consultório ou com moldeira de uso caseiro, sempre depois de avaliar a saúde das gengivas e a presença de cáries ou sensibilidade.</p></div>
+      </article>
+      <article class="trat">
+        <div class="trat-icone"><svg viewBox="0 0 24 24"><path d="M12 3a4 4 0 014 4v2l2 3-2 1v8h-3v-5h-2v5H8v-8l-2-1 2-3V7a4 4 0 014-4z"/></svg></div>
+        <div><h3>Restaurações estéticas</h3><p>Resina na cor exata do seu dente para tratar cáries, fraturas e desgastes, com acabamento que não chama atenção.</p></div>
+      </article>
+      <article class="trat">
+        <div class="trat-icone"><svg viewBox="0 0 24 24"><path d="M12 3v18"/><path d="M8 7l4 3 4-3"/><path d="M8 13l4 3 4-3"/></svg></div>
+        <div><h3>Tratamento de canal</h3><p>Feito com anestesia eficaz e, na maioria dos casos, em uma ou duas sessões. O objetivo é eliminar a dor e manter o seu dente natural.</p></div>
+      </article>
+      <article class="trat">
+        <div class="trat-icone"><svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="7" rx="2"/><path d="M8 14h8M8.500 17.500h7M10 21h4"/></svg></div>
+        <div><h3>Implantes dentários</h3><p>Planejamento com tomografia, cirurgia guiada e prótese definitiva. Você recebe o cronograma completo antes de decidir.</p></div>
+      </article>
+      <article class="trat">
+        <div class="trat-icone"><svg viewBox="0 0 24 24"><rect x="3" y="9" width="18" height="6" rx="3"/><path d="M8 9v6M12 9v6M16 9v6"/></svg></div>
+        <div><h3>Aparelhos e alinhadores</h3><p>Ortodontia fixa, estética ou alinhadores transparentes para adolescentes e adultos, com consultas de manutenção em horários flexíveis.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- A CLÍNICA -->
+<section class="sobre" id="clinica">
+  <div class="wrap sobre-grade">
+    <figure>
+      <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=900&q=75" alt="Cirurgiã-dentista conversando com paciente durante a consulta" width="900" height="1040" loading="lazy">
+    </figure>
+    <div>
+      <h2>Uma clínica pequena de propósito</h2>
+      <p>Atendemos poucos pacientes por dia para que cada consulta tenha o tempo necessário. Você não é passado de cadeira em cadeira: o profissional que faz a sua avaliação é o mesmo que acompanha o tratamento até o fim.</p>
+      <p>Explicamos o diagnóstico com imagens e em linguagem simples, apresentamos as opções possíveis e respeitamos o ritmo da sua decisão.</p>
+      <ul class="pontos">
+        <li>Equipe com cirurgiões-dentistas registrados no CRO e especialistas em cada área.</li>
+        <li>Radiografias digitais, que expõem o paciente a menos radiação.</li>
+        <li>Atendimento adaptado para quem tem medo de dentista, crianças e idosos.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- COMO FUNCIONA -->
+<section id="atendimento">
+  <div class="wrap">
+    <div class="cabecalho-secao">
+      <h2>Como é o seu atendimento</h2>
+      <p>Um caminho simples, do primeiro contato até o sorriso resolvido.</p>
+    </div>
+    <div class="passos">
+      <div class="passo">
+        <h3>Avaliação inicial</h3>
+        <p>Conversamos sobre seu histórico e queixas, examinamos boca e gengivas e fazemos as radiografias necessárias. A consulta dura cerca de 40 minutos.</p>
+      </div>
+      <div class="passo">
+        <h3>Plano de tratamento</h3>
+        <p>Você recebe por escrito o que precisa ser feito, em que ordem, em quanto tempo e quanto custa, com opções de pagamento.</p>
+      </div>
+      <div class="passo">
+        <h3>Tratamento e retorno</h3>
+        <p>Executamos as etapas combinadas e agendamos revisões periódicas, para que o resultado se mantenha por anos.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALERIA -->
+<section class="galeria" id="galeria">
+  <div class="wrap">
+    <div class="cabecalho-secao">
+      <h2>Conheça a clínica por dentro</h2>
+      <p>Ambientes claros, silenciosos e organizados para você chegar tranquilo.</p>
+    </div>
+    <div class="grade-fotos">
+      <figure class="g1"><img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=1000&q=70" alt="Consultório odontológico com cadeira e equipamentos" loading="lazy"></figure>
+      <figure><img src="https://images.unsplash.com/photo-1609840114035-3c981b782dfe?auto=format&fit=crop&w=600&q=70" alt="Cadeira odontológica em sala de atendimento" loading="lazy"></figure>
+      <figure><img src="https://images.unsplash.com/photo-1598256989800-fe5f95da9787?auto=format&fit=crop&w=600&q=70" alt="Profissional preparando instrumentos de atendimento" loading="lazy"></figure>
+      <figure class="g4"><img src="https://images.unsplash.com/photo-1606265752439-1f18756aa5fc?auto=format&fit=crop&w=1000&q=70" alt="Equipe da clínica em atendimento" loading="lazy"></figure>
+      <figure><img src="https://images.unsplash.com/photo-1571772996211-2f02c9727629?auto=format&fit=crop&w=600&q=70" alt="Recepção iluminada da clínica" loading="lazy"></figure>
+      <figure><img src="https://images.unsplash.com/photo-1445527815219-ecbfec67492e?auto=format&fit=crop&w=600&q=70" alt="Sala de espera confortável" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+<!-- DÚVIDAS -->
+<section id="duvidas">
+  <div class="wrap faq-grade">
+    <div>
+      <h2>Dúvidas que costumam aparecer antes da primeira consulta</h2>
+    </div>
+    <div>
+      <details>
+        <summary>Quanto custa a primeira avaliação?</summary>
+        <p>O valor é informado no momento do agendamento, sem surpresas. Se você fechar o tratamento conosco, parte do valor da avaliação pode ser abatida do orçamento.</p>
+      </details>
+      <details>
+        <summary>Vocês atendem convênios?</summary>
+        <p>Trabalhamos com alguns convênios odontológicos. Envie o nome do seu plano pelo WhatsApp e confirmamos a cobertura antes da consulta.</p>
+      </details>
+      <details>
+        <summary>Tenho medo de dentista. Como vocês lidam com isso?</summary>
+        <p>Combinamos sinais de pausa, explicamos cada etapa antes de realizá-la e usamos técnicas de anestesia que reduzem o desconforto. Você pode interromper o procedimento a qualquer momento.</p>
+      </details>
+      <details>
+        <summary>Crianças podem ser atendidas?</summary>
+        <p>Sim. Atendemos a partir dos 3 anos, com consultas curtas e uma abordagem pensada para que a primeira experiência seja positiva.</p>
+      </details>
+      <details>
+        <summary>Posso parcelar o tratamento?</summary>
+        <p>Sim. Aceitamos Pix, cartões de crédito e débito, com parcelamento conforme o valor do plano de tratamento.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- LOCALIZAÇÃO -->
+<section class="local" id="localizacao">
+  <div class="wrap">
+    <div class="cabecalho-secao">
+      <h2>Onde estamos</h2>
+      <p>Fácil acesso, estacionamento conveniado ao lado e entrada sem degraus.</p>
+    </div>
+    <div class="local-grade">
+      <div class="mapa">
+        <iframe title="Mapa com a localização da Clínica Alvorada" src="https://maps.google.com/maps?q=Av.%20Batel%2C%201250%2C%20Curitiba%2C%20PR&amp;z=15&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+      <div class="info">
+        <h3>Informações de contato</h3>
+        <dl>
+          <div><dt>Endereço</dt><dd>Av. Batel, 1250, sala 304<br>Batel, Curitiba, PR, 80420-090</dd></div>
+          <div><dt>Horários</dt><dd>Segunda a sexta, das 8h às 19h<br>Sábado, das 8h às 13h</dd></div>
+          <div><dt>Telefone e WhatsApp</dt><dd>(41) 99999-0000</dd></div>
+          <div><dt>E-mail</dt><dd>contato@clinicaalvorada.com.br</dd></div>
+          <div><dt>Responsável técnico</dt><dd>Dra. Helena Souza, CRO-PR 00000</dd></div>
+        </dl>
+        <a class="btn btn-primario" href="https://www.google.com/maps/dir/?api=1&amp;destination=Av.%20Batel%2C%201250%2C%20Curitiba%2C%20PR" target="_blank" rel="noopener">Traçar rota</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CHAMADA FINAL -->
+<section class="final">
+  <div class="wrap final-grade">
+    <div>
+      <h2>Marque sua avaliação e saiba exatamente o que fazer</h2>
+      <p>Escolha um horário pelo WhatsApp. Se for urgente, avise na primeira mensagem.</p>
+    </div>
+    <a class="btn btn-claro" href="https://wa.me/5541999990000?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener">Falar no WhatsApp</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap rodape">
+    <p><strong>Clínica Alvorada Odontologia</strong><br>CNPJ 00.000.000/0001-00 · Resp. técnica: Dra. Helena Souza, CRO-PR 00000</p>
+    <p>© 2026 Clínica Alvorada. Todos os direitos reservados.</p>
+  </div>
+</footer>
+
+</body>
+</html>
